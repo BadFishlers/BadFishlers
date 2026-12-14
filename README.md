@@ -10,7 +10,7 @@
 <br>
 <p align="center">
 <img src="https://github.com/BadFishlers/teaching/blob/cefdd5d215af23930b3b1e47b63424e67510cc24/image_2026-12-14_225418866.png" width="10"/>
-<p align="center"> $\color{#522515}{"you}$ $\color{#7a432f}{are}$ $\color{#b0664c}{dearer}$ $\color{#c99785}{to}$ $\color{#522515}{me}$ $\color{#7a432f}{than}$ $\color{#b0664c}{all}$ $\color{#c99785}{the}$ $\color{#522515}{bats}$ $\color{#7a432f}{in}$ $\color{#b0664c}{all}$ $\color{#c99785}{caves}$ $\color{#522515}{in}$ $\color{#7a432f}{the}$ $\color{#b0664c}{world."}$ 
+<p align="center"> $\color{#522515}{"you}$ $\color{#7a432f}{are}$ $\color{#b0664c}{dearer}$ $\color{#c99785}{to}$ $\color{#522515}{me}$ $\color{#7a432f}{than}$ $\color{#b0664c}{all}$ $\color{#c99785}{the}$ $\color{#522515}{bats}$ $\color{#7a432f}{in}$ $\color{#b0664c}{all}$ $\color{#c99785}{caves}$ $\color{#522515}{in}$ $\color{#7a432f}{the}$ $\color{#b0664c}{world."}$ <br>
 <img src="https://github.com/BadFishlers/teaching/blob/5a99e5a8d036d50ecf56897fd950bf655dc1b74f/bro137.webp" width="20"/>
   
    <p align="center">
